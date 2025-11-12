@@ -1,0 +1,61 @@
+﻿<local:MyCard Title="欢迎使用LazyPCL v2.9.1">
+    <StackPanel Margin="25,40,23,8">
+        <TextBlock Margin="0,0,0,8" HorizontalAlignment="Center" Text="服务器模组整合包，丢掉大脑，拯救狗服主，你值得拥有" />
+        <TextBlock Margin="0,0,0,8" HorizontalAlignment="Center" Text="当前版本仅在Xplus的基础上进行适用性优化修改" />
+        <Image Margin="0,0,0,8" HorizontalAlignment="Center" Height="150" Source="{path}\PCL\SCB_Logo.png" />
+        <TextBlock Margin="0,0,0,8" Foreground="#8C7721" HorizontalAlignment="Center" Text="此版本专供SCB服务器使用" />
+        <TextBlock Margin="20,5,20,0" FontSize="11" HorizontalAlignment="Center" Text="本人并未对PCL本体做任何更改" />
+        <TextBlock Margin="20,5,20,0" FontSize="11" HorizontalAlignment="Center" Text="Modified from Blank_ark" />
+    </StackPanel>
+</local:MyCard>
+
+<local:MyCard Title="作者的话" CanSwap="True" IsSwaped="True">
+    <StackPanel Margin="25,40,23,8">
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="当前版本为1.4测试版" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="此版本添加了新的懒人功能面板功能，和测试中的共享投影功能" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="游戏可能会有BUG崩溃问题，修改了启动器快捷菜单，本体包为1.4Beta版" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="除共享投影模组并未测试完成，其他模组均已测试调试完成" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="小概率可能运行不稳定或出现BUG" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="添加投影共享模组，提供以下功能" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="让服务器内的其他玩家能看到你放置的投影" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="可以一起完成投影建筑" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="可以查看最后一个修改投影的人" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="祝你当苦力面包人快乐" />
+        <TextBlock Margin="0,0,0,4" HorizontalAlignment="Left" Text="——空白ark" />
+        <Image Margin="0,0,0,8" HorizontalAlignment="Center" Height="150" Source="{path}\PCL\emoj.png" />
+    </StackPanel>
+</local:MyCard>
+    
+<local:MyCard Title="懒人功能面板" CanSwap="True" IsSwaped="True">
+    <StackPanel Margin="25,40,23,15">
+        <local:MyHint Margin="0,0,0,7" IsWarn="False" Text="为找不到文件夹的小白准备的打开文件夹功能" />
+        <local:MyHint Margin="0,0,0,7" Text="MOD是.jar文件 材质和光影是.zip文件 不需要解压！" />
+        <!-- 这是第一行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                   Text="打开MOD文件夹" EventType="打开文件" EventData="openmods.bat" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                   Text="打开材质文件夹" EventType="打开文件" EventData="openresourcepacks.bat" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                   Text="打开光影文件夹" EventType="打开文件" EventData="openshaderpacks.bat" />
+        </StackPanel>
+        <!-- 这是第二行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+                   Text="打开Replay文件夹" EventType="打开文件" EventData="openreplay.bat" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Red"
+                   Text="打开蓝图文件夹" EventType="打开文件" EventData="openschematics.bat" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+                   Text="打开地图文件夹" EventType="打开文件" EventData="openworld.bat" />
+        </StackPanel>
+        <!-- 这是第三行 -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Red"
+                   Text="SCB游玩手册" EventType="打开网页" EventData="https://docs.qq.com/doc/DREVQSGZsZHdjRFN1" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0" ColorType="Highlight"
+                   Text="SCB官方账号" EventType="打开网页" EventData="https://space.bilibili.com/321885031" />
+            <local:MyButton Margin="0,0,10,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                   Text="刷新主页" EventType="刷新主页" ToolTip="战术调试" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
